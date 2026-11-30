@@ -9,7 +9,7 @@ t =  []
 
 # simulation 
 red_count = 0
-trials = 100000
+trials = 1000
 
 for i in range(1, trials + 1):
     draw = random.choice(deck)
